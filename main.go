@@ -18,7 +18,7 @@ func eventHandler(w http.ResponseWriter, r *http.Request) {
 
 	xpMultiplier := 2
 	if isPremium {
-		xpMultiplier = 3
+		xpMultiplier = 4
 	}
 
 	response := EventResponse{
