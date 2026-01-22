@@ -16,10 +16,15 @@ func eventHandler(w http.ResponseWriter, r *http.Request) {
 	premium := r.URL.Query().Get("premium")
 	isPremium := premium == "true"
 
+	xpMultiplier := 2
+	if isPremium {
+		xpMultiplier = 4
+	}
+
 	response := EventResponse{
 		EventName:    "Weekend XP Event",
 		IsPremium:    isPremium,
-		XPMultiplier: 2,
+		XPMultiplier: xpMultiplier,
 	}
 
 	w.Header().Set("Content-Type", "application/json")
