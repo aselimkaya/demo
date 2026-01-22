@@ -1,0 +1,15 @@
+# Go build files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
+
+# VS Code
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
